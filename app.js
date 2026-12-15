@@ -1,4 +1,5 @@
 const DATA_URL = "data/consultations.json";
+const REPOSITORY_DATA_URL = "https://raw.githubusercontent.com/pan4o1/nppkozloduy/main/data/consultations.json";
 const PAGE_SIZE = 15;
 
 const state = {
@@ -268,15 +269,34 @@ function resetFilters() {
   filterItems();
 }
 
+async function fetchConsultations() {
+  const sources = location.hostname === "pan4o1.github.io"
+    ? [REPOSITORY_DATA_URL, DATA_URL]
+    : [DATA_URL, REPOSITORY_DATA_URL];
+  const errors = [];
+  for (const url of sources) {
+    try {
+      const response = await fetch(url, { cache: "no-cache", signal: AbortSignal.timeout(8000) });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const payload = await response.json();
+      if (!Array.isArray(payload?.items) || payload.count !== payload.items.length) {
+        throw new Error("Invalid consultations archive");
+      }
+      return payload;
+    } catch (error) {
+      errors.push(error);
+    }
+  }
+  throw new AggregateError(errors, "Consultations archive unavailable");
+}
+
 async function loadData() {
   el("loadingState").hidden = false;
   el("errorState").hidden = true;
   resultList.hidden = true;
   try {
-    const response = await fetch(`${DATA_URL}?v=${Date.now()}`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const payload = await response.json();
-    state.items = Array.isArray(payload.items) ? payload.items : [];
+    const payload = await fetchConsultations();
+    state.items = payload.items;
     const generated = new Date(payload.generated_at);
     el("asOfDate").textContent = Number.isNaN(generated.getTime()) ? "неизвестна дата" : new Intl.DateTimeFormat("bg-BG", { dateStyle: "medium", timeStyle: "short" }).format(generated);
     el("syncState").classList.remove("is-error");
