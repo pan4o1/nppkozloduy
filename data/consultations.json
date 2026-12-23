@@ -1,12 +1,40 @@
 {
-  "generated_at": "2026-12-23T05:59:39Z",
+  "generated_at": "2026-12-23T13:47:24Z",
   "source": "https://www.kznpp.org/bg/pazarni-konsultatsii",
-  "source_pages": 135,
-  "count": 1620,
-  "consultations_with_offers": 1311,
-  "published_offers": 2630,
-  "details_checked_count": 1620,
+  "source_pages": 136,
+  "count": 1622,
+  "consultations_with_offers": 1312,
+  "published_offers": 2633,
+  "details_checked_count": 1622,
   "items": [
+    {
+      "id": "7264",
+      "title": "Доставка на резервни части за гайковерт тип SSM 54/8000-DR 100 производство на \"Siempelkamp Tensioning Systems\" GmbH",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-01-22",
+      "reference": "59310",
+      "description": "59310 - Пазарни консултации по чл.44 от ЗОП",
+      "url": "https://www.kznpp.org/bg/pazarni-konsultatsii/7264",
+      "attachment_count": 3,
+      "offer_count": 0,
+      "offers": [],
+      "details_checked": true,
+      "details_checked_at": "2026-12-23T13:47:21Z"
+    },
+    {
+      "id": "7263",
+      "title": "Доставка на електромагнитен пневморазпределител AIRTEC за азотен генератор Compakt Line CL MIDI 9x2",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-01-12",
+      "reference": "59309",
+      "description": "59309 - Пазарни консултации по чл. 44 от ЗОП",
+      "url": "https://www.kznpp.org/bg/pazarni-konsultatsii/7263",
+      "attachment_count": 2,
+      "offer_count": 0,
+      "offers": [],
+      "details_checked": true,
+      "details_checked_at": "2026-12-23T13:47:21Z"
+    },
     {
       "id": "7262",
       "title": "Доставка на резервни части за газодувки тип ICE 85 и ICE 220 с технологично обозначение 5,6TS11,12,13D01 и 5,6TS21,22,23D01",
@@ -19,7 +47,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7261",
@@ -33,7 +61,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7260",
@@ -47,7 +75,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7259",
@@ -61,7 +89,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7257",
@@ -75,7 +103,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7254",
@@ -95,7 +123,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7253",
@@ -109,7 +137,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7252",
@@ -123,7 +151,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:35Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7251",
@@ -143,7 +171,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7249",
@@ -163,7 +191,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7247",
@@ -177,7 +205,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7246",
@@ -191,7 +219,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7245",
@@ -201,11 +229,27 @@
       "reference": "59142",
       "description": "59142 - Пазарна консултация по реда на чл.44 от ЗОП",
       "url": "https://www.kznpp.org/bg/pazarni-konsultatsii/7245",
-      "attachment_count": 2,
-      "offer_count": 0,
-      "offers": [],
+      "attachment_count": 5,
+      "offer_count": 3,
+      "offers": [
+        {
+          "name": "Индикативно предложение ИБЛ България ЕАД.pdf",
+          "url": "https://www.kznpp.org/upload/39279/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%98%D0%91%D0%9B+%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F+%D0%95%D0%90%D0%94.pdf",
+          "participant": "ИБЛ България ЕАД"
+        },
+        {
+          "name": "Индикативно предложение МИАМ БЪЛГАРИЯ ООД.pdf",
+          "url": "https://www.kznpp.org/upload/39280/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%9C%D0%98%D0%90%D0%9C+%D0%91%D0%AA%D0%9B%D0%93%D0%90%D0%A0%D0%98%D0%AF+%D0%9E%D0%9E%D0%94.pdf",
+          "participant": "МИАМ БЪЛГАРИЯ ООД"
+        },
+        {
+          "name": "Индикативно предложение Монтажи КО.pdf",
+          "url": "https://www.kznpp.org/upload/39281/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5++%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%B8+%D0%9A%D0%9E.pdf",
+          "participant": "Монтажи КО"
+        }
+      ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7242",
@@ -230,7 +274,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:21Z"
     },
     {
       "id": "7239",
@@ -244,7 +288,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7237",
@@ -264,7 +308,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7236",
@@ -294,7 +338,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7234",
@@ -308,7 +352,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7232",
@@ -333,7 +377,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7230",
@@ -363,7 +407,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7229",
@@ -393,7 +437,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7228",
@@ -407,7 +451,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7218",
@@ -427,7 +471,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:36Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7217",
@@ -447,7 +491,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7214",
@@ -461,7 +505,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7211",
@@ -481,7 +525,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7210",
@@ -501,7 +545,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7207",
@@ -521,7 +565,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7205",
@@ -546,7 +590,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7204",
@@ -576,7 +620,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:22Z"
     },
     {
       "id": "7202",
@@ -611,7 +655,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7201",
@@ -636,7 +680,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7199",
@@ -661,7 +705,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7198",
@@ -681,7 +725,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7197",
@@ -695,7 +739,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7196",
@@ -715,7 +759,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:37Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7195",
@@ -740,7 +784,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7190",
@@ -770,7 +814,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7188",
@@ -790,7 +834,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7187",
@@ -810,7 +854,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7186",
@@ -835,7 +879,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7185",
@@ -860,7 +904,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7184",
@@ -874,7 +918,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7183",
@@ -904,7 +948,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7182",
@@ -924,7 +968,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7179",
@@ -944,7 +988,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:23Z"
     },
     {
       "id": "7177",
@@ -964,7 +1008,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7174",
@@ -978,7 +1022,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7173",
@@ -998,7 +1042,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7171",
@@ -1018,7 +1062,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7169",
@@ -1032,7 +1076,7 @@
       "offer_count": 0,
       "offers": [],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7168",
@@ -1052,7 +1096,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:38Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7164",
@@ -1072,7 +1116,7 @@
         }
       ],
       "details_checked": true,
-      "details_checked_at": "2026-12-23T05:59:39Z"
+      "details_checked_at": "2026-12-23T13:47:24Z"
     },
     {
       "id": "7163",
